@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    
+    <style>
+        input:vaild {
+            border: 2px solid green;
+        }
+        input:invalid {
+            border: 2px solid red;
+        }
+        .form-section {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Form Validation Example</h1>
+    <form>
+        <div class="form-section">
+            <label for="username">Username (required, 3-15 chars):</label><br>
+            <input type="text" id="username" name="username" required pattern=".{3,15}" title="3 to 15 characters">
+        </div>
+
+        <div class="form-section">
+            <label for="email">Email (required):</label><br>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-section">
+            <label for="password">Password (required, min 6 chars):</label><br>
+            <input type="password" id="password" name="password" required pattern=".{6,}" title="At least 6 characters">
+        </div>
+
+        <div class="form-section">
+            <label for="age">Age (optional, number between 1 and 120):</label><br>
+            <input type="number" id="age" name="age" min="1" max="120">
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
